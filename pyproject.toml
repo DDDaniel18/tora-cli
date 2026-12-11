@@ -18,7 +18,7 @@ Homepage = "https://github.com/DDDaniel18/tora-cli"
 tora = "tora_cli:main"
 
 [tool.setuptools]
-packages = ["tora_cli"]
+packages = ["tora_cli", "tora_cli.data"]
 
 [tool.setuptools.package-data]
-tora_cli = ["data/*"]
+"tora_cli.data" = ["*.txt", "*.json"]

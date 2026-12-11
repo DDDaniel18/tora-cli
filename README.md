@@ -29,18 +29,26 @@ Quotes are in the original Hebrew and checked against [Sefaria](https://www.sefa
 
 ## Install
 
+### Linux
+
+```bash
+pipx install git+https://github.com/DDDaniel18/tora-cli
+```
+
+No pipx? `sudo apt install pipx` (or `pip install --user pipx`), then run `pipx ensurepath` and open a new terminal.
+
+### Windows
+
 1. Install [Python 3.10+](https://www.python.org/downloads/) and tick **"Add python.exe to PATH"**.
-2. Download the repo and install the dependency:
+2. In a terminal:
    ```bat
-   git clone https://github.com/DDDaniel18/tora-cli.git
-   cd tora-cli
-   pip install -r requirements.txt
+   pip install git+https://github.com/DDDaniel18/tora-cli
    ```
-   No Git? Use **Code → Download ZIP** and extract it.
-3. Add the folder to your PATH: press <kbd>Win</kbd>, search **"Edit environment variables for your account"** → **Path** → **Edit** → **New** → paste the folder path → **OK**.
-4. Open a **new** terminal and type `tora`.
+   No Git? Download the ZIP from **Code → Download ZIP**, extract it, and run `pip install .` inside the folder.
+3. Open a **new** terminal and type `tora`.
 
 > If Hebrew shows as boxes, set your terminal font to `Cascadia Mono, Noto Sans Hebrew`.
+> If Hebrew comes out reversed, set `TORA_BIDI=native` (or `reverse`) to override the automatic detection.
 
 ## Credits
 
