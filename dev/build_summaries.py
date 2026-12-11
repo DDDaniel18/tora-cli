@@ -9,7 +9,7 @@ import json
 import urllib.request
 from pathlib import Path
 
-OUT = Path(__file__).parent.parent / "tora-summaries.json"
+OUT = Path(__file__).parent.parent / "tora_cli" / "data" / "tora-summaries.json"
 
 PARASHOT = {
     "בראשית": ["bereshit"], "נח": ["noach"], "לך לך": ["lech-lecha"], "וירא": ["vayera"],

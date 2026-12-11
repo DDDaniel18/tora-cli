@@ -13,7 +13,7 @@ import urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).parent
-BIN = HERE.parent
+BIN = HERE.parent / "tora_cli" / "data"
 CACHE = HERE / "cache"
 CACHE.mkdir(exist_ok=True)
 

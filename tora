@@ -1,0 +1,3 @@
+#!/bin/sh
+# Linux/macOS launcher for running from a clone: symlink this into ~/.local/bin
+exec python3 "$(dirname "$(readlink -f "$0")")/tora.py" "$@"

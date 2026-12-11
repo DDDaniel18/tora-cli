@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 dev/cache/
 dev/review.txt
+build/
+*.egg-info/

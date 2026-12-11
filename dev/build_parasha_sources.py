@@ -14,7 +14,7 @@ from pathlib import Path
 
 from build_summaries import PARASHOT
 
-OUT = Path(__file__).parent.parent / "tora-parasha-sources.json"
+OUT = Path(__file__).parent.parent / "tora_cli" / "data" / "tora-parasha-sources.json"
 NIKUD = re.compile(r"[֑-ׇ]")
 TAGS = re.compile(r"<[^>]+>")
 MIN_LEN, MAX_LEN, PER_PARASHA = 60, 650, 8
