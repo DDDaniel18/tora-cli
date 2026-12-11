@@ -9,7 +9,7 @@
 ![Sources](https://img.shields.io/badge/sources-Sefaria-c9a24a)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-<img src="assets/preview.svg" alt="tora in the terminal" width="720">
+<img src="assets/demo.svg" alt="tora in the terminal" width="720">
 
 </div>
 
