@@ -1,0 +1,310 @@
+{
+ "tora.txt": {
+  "1": [
+   "Shabbat 31a"
+  ],
+  "2": [
+   "Pirkei Avot 4:1"
+  ],
+  "3": [
+   "Pirkei Avot 4:1"
+  ],
+  "4": [
+   "Pirkei Avot 4:1"
+  ],
+  "5": [
+   "Pirkei Avot 2:16"
+  ],
+  "6": [
+   "Pirkei Avot 1:14"
+  ],
+  "7": [
+   "Pirkei Avot 2:4"
+  ],
+  "8": [
+   "Pirkei Avot 1:15"
+  ],
+  "9": [
+   "Pirkei Avot 2:5"
+  ],
+  "10": [
+   "Pirkei Avot 1:6"
+  ],
+  "11": [
+   "Pirkei Avot 2:10"
+  ],
+  "12": [
+   "Proverbs 24:16"
+  ],
+  "13": [
+   "Likutei Moharan, Part II 48"
+  ],
+  "14": [
+   "Likutei Moharan, Part II 112"
+  ],
+  "15": [
+   "Likutei Moharan, Part II 24"
+  ],
+  "16": [
+   "Sanhedrin 106b"
+  ],
+  "17": [
+   "Berakhot 17a"
+  ],
+  "18": [
+   "Shevuot 39a"
+  ],
+  "19": [
+   "Shabbat 151b"
+  ],
+  "20": [],
+  "21": [
+   "Psalms 118:24"
+  ],
+  "22": [
+   "Deuteronomy 4:4"
+  ],
+  "23": [
+   "Deuteronomy 30:19"
+  ],
+  "24": [
+   "Deuteronomy 16:14-15"
+  ],
+  "25": [
+   "Rashi on Genesis 12:1"
+  ],
+  "26": [
+   "Genesis 1:5"
+  ],
+  "27": [
+   "Bereshit Rabbah 1:10"
+  ],
+  "28": [
+   "Mishnah Sanhedrin 4:5"
+  ],
+  "29": [
+   "Mishnah Sanhedrin 4:5"
+  ],
+  "30": [
+   "Shabbat 127a"
+  ],
+  "31": [
+   "Rashi on Genesis 28:10"
+  ],
+  "32": [
+   "Genesis 45:5"
+  ],
+  "33": [
+   "Exodus 3:4"
+  ],
+  "34": [
+   "Shabbat 88a"
+  ],
+  "35": [
+   "Sifra, Kedoshim, Chapter 4 12",
+   "Jerusalem Talmud Nedarim 9:4"
+  ],
+  "36": [
+   "Shabbat 133b"
+  ],
+  "37": [
+   "Menachot 99b"
+  ],
+  "38": [
+   "Avot DeRabbi Natan 6"
+  ],
+  "39": [
+   "Berakhot 58a"
+  ]
+ },
+ "tora-long.txt": {
+  "1": [
+   "Shemot Rabbah 2:2"
+  ],
+  "2": [
+   "Shabbat 31a"
+  ],
+  "3": [
+   "Taanit 23a"
+  ],
+  "4": [
+   "Sotah 37a"
+  ],
+  "5": [
+   "Mishnah Rosh Hashanah 3:8",
+   "Exodus 17:12"
+  ],
+  "6": [
+   "Makkot 24b"
+  ],
+  "7": [],
+  "8": [],
+  "9": [],
+  "10": []
+ },
+ "tora-parasha.txt": {
+  "1": [
+   "Rashi on Genesis 1:1"
+  ],
+  "2": [
+   "Rashi on Genesis 6:9"
+  ],
+  "3": [
+   "Rashi on Genesis 12:2"
+  ],
+  "4": [
+   "Rashi on Genesis 18:1"
+  ],
+  "5": [
+   "Rashi on Genesis 23:1"
+  ],
+  "6": [
+   "Rashi on Genesis 25:22"
+  ],
+  "7": [
+   "Berakhot 26b"
+  ],
+  "8": [
+   "Rashi on Genesis 32:11"
+  ],
+  "9": [
+   "Rashi on Genesis 37:2"
+  ],
+  "10": [
+   "Rashi on Genesis 41:16"
+  ],
+  "11": [
+   "Bereshit Rabbah 93:10"
+  ],
+  "12": [
+   "Genesis 48:20"
+  ],
+  "13": [
+   "Rashi on Exodus 2:11"
+  ],
+  "14": [
+   "Exodus 6:9"
+  ],
+  "15": [
+   "Rashi on Exodus 12:17"
+  ],
+  "16": [
+   "Rashi on Exodus 14:15"
+  ],
+  "17": [
+   "Rashi on Exodus 19:2"
+  ],
+  "18": [
+   "Rashi on Exodus 21:1"
+  ],
+  "19": [
+   "Yoma 72b"
+  ],
+  "20": [
+   "Kitzur Baal Haturim on Exodus 27:20"
+  ],
+  "21": [
+   "Exodus 30:15"
+  ],
+  "22": [
+   "Rashi on Exodus 38:8"
+  ],
+  "23": [
+   "Shemot Rabbah 51:6"
+  ],
+  "24": [
+   "Kitzur Baal Haturim on Leviticus 1:1"
+  ],
+  "25": [
+   "Rashi on Leviticus 6:2"
+  ],
+  "26": [
+   "Rashi on Leviticus 10:3"
+  ],
+  "27": [
+   "Arakhin 16b"
+  ],
+  "28": [
+   "Arakhin 15b"
+  ],
+  "29": [
+   "Yoma 85b"
+  ],
+  "30": [
+   "Rashi on Leviticus 19:14"
+  ],
+  "31": [
+   "Rashi on Leviticus 21:1"
+  ],
+  "32": [
+   "Rashi on Leviticus 25:17"
+  ],
+  "33": [
+   "Rashi on Leviticus 26:3"
+  ],
+  "34": [
+   "Bamidbar Rabbah 1:7"
+  ],
+  "35": [
+   "Mishnah Oktzin 3:12",
+   "Numbers 6:24-26"
+  ],
+  "36": [
+   "Rashi on Numbers 8:3"
+  ],
+  "37": [
+   "Numbers 13:33"
+  ],
+  "38": [
+   "Pirkei Avot 5:17"
+  ],
+  "39": [
+   "Bamidbar Rabbah 19:3"
+  ],
+  "40": [
+   "Rashi on Numbers 24:5"
+  ],
+  "41": [
+   "Rashi on Numbers 27:7"
+  ],
+  "42": [
+   "Numbers 30:3"
+  ],
+  "43": [
+   "Rashi on Numbers 33:1"
+  ],
+  "44": [
+   "Rashi on Deuteronomy 1:1"
+  ],
+  "45": [
+   "Mishnah Berakhot 9:5"
+  ],
+  "46": [
+   "Menachot 43b"
+  ],
+  "47": [
+   "Rashi on Deuteronomy 15:8"
+  ],
+  "48": [
+   "Sanhedrin 32b"
+  ],
+  "49": [
+   "Deuteronomy 22:2-3"
+  ],
+  "50": [
+   "Deuteronomy 28:47"
+  ],
+  "51": [
+   "Deuteronomy 29:9-10"
+  ],
+  "52": [
+   "Chagigah 3a"
+  ],
+  "53": [
+   "Rashi on Deuteronomy 32:1"
+  ],
+  "54": [
+   "Rashi on Deuteronomy 34:12"
+  ]
+ }
+}

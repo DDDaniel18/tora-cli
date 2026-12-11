@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img" aria-label="tora terminal preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1d24"/>
+      <stop offset="1" stop-color="#121318"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="330" rx="14" fill="url(#bg)"/>
+  <rect width="760" height="38" rx="14" fill="#23252e"/>
+  <rect y="24" width="760" height="14" fill="#23252e"/>
+  <circle cx="24" cy="19" r="6" fill="#ff5f57"/>
+  <circle cx="44" cy="19" r="6" fill="#febc2e"/>
+  <circle cx="64" cy="19" r="6" fill="#28c840"/>
+  <text x="380" y="24" fill="#8b8d98" font-family="Consolas, 'Cascadia Mono', monospace" font-size="13" text-anchor="middle">Command Prompt</text>
+
+  <text x="28" y="72" fill="#c9cbd3" font-family="Consolas, 'Cascadia Mono', monospace" font-size="15">C:\&gt; <tspan fill="#e6c26e">tora</tspan> -w</text>
+
+  <rect x="40" y="92" width="680" height="200" rx="12" fill="none" stroke="#c9a24a" stroke-width="1.6"/>
+  <rect x="470" y="82" width="230" height="22" fill="#16171d"/>
+  <text x="585" y="98" fill="#e6c26e" font-family="'Frank Ruhl Libre', 'David', 'Noto Serif Hebrew', serif" font-size="17" font-weight="bold" text-anchor="middle" direction="rtl">דבר תורה לפרשת מקץ</text>
+
+  <text x="690" y="148" fill="#f2f2f2" font-family="'Frank Ruhl Libre', 'David', 'Noto Serif Hebrew', serif" font-size="20" text-anchor="end" direction="rtl">"בלעדי, אלוקים יענה את שלום פרעה" –</text>
+  <text x="690" y="180" fill="#f2f2f2" font-family="'Frank Ruhl Libre', 'David', 'Noto Serif Hebrew', serif" font-size="20" text-anchor="end" direction="rtl">אין החכמה משלי, אלא אלוקים יתן עניה בפי.</text>
+  <text x="690" y="224" fill="#8c8c96" font-family="'Frank Ruhl Libre', 'David', 'Noto Serif Hebrew', serif" font-size="16" font-style="italic" text-anchor="end" direction="rtl">— רש"י, בראשית מא, טז</text>
+
+  <rect x="420" y="282" width="280" height="22" fill="#14151a"/>
+  <text x="560" y="297" fill="#8c8c96" font-family="'Frank Ruhl Libre', 'David', 'Noto Serif Hebrew', serif" font-size="14" text-anchor="middle" direction="rtl">פרשת מקץ · א׳ טבת תשפ״ז</text>
+</svg>
