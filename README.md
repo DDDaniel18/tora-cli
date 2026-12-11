@@ -35,8 +35,6 @@ Quotes are in the original Hebrew and checked against [Sefaria](https://www.sefa
 pipx install git+https://github.com/DDDaniel18/tora-cli
 ```
 
-No pipx? `sudo apt install pipx` (or `pip install --user pipx`), then run `pipx ensurepath` and open a new terminal.
-
 ### Windows
 
 1. Install [Python 3.10+](https://www.python.org/downloads/) and tick **"Add python.exe to PATH"**.
