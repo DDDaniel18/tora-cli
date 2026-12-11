@@ -29,24 +29,11 @@ Quotes are in the original Hebrew and checked against [Sefaria](https://www.sefa
 
 ## Install
 
-### Linux
-
 ```bash
 pipx install git+https://github.com/DDDaniel18/tora-cli
 ```
 
-### Windows
-
-1. Install [Python 3.10+](https://www.python.org/downloads/) and tick **"Add python.exe to PATH"**.
-2. In a terminal:
-   ```bat
-   pip install git+https://github.com/DDDaniel18/tora-cli
-   ```
-   No Git? Download the ZIP from **Code → Download ZIP**, extract it, and run `pip install .` inside the folder.
-3. Open a **new** terminal and type `tora`.
-
-> If Hebrew shows as boxes, set your terminal font to `Cascadia Mono, Noto Sans Hebrew`.
-> If Hebrew comes out reversed, set `TORA_BIDI=native` (or `reverse`) to override the automatic detection.
+Works on Linux and Windows (Python 3.10+). If Hebrew comes out reversed, set `TORA_BIDI=native` or `TORA_BIDI=reverse`.
 
 ## Credits
 
